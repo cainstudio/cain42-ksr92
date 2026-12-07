@@ -12,10 +12,10 @@
 **Verify offline** (stdlib only, imports no CAIN code; recomputes every test, the orbits from scratch, the verdicts, manifest and Merkle root):
 
 ```
-python3 -I verify_ksr92_offline.py .
+python3 -I bundle/verify_ksr92_offline.py bundle
 ```
 
-Read `KSR92_FINAL_REPORT.md` first, then `KSR92_PHASE0.json` (reproduction of KSR-88/90/91 and recorded discrepancies), `KSR92_HYPOTHESIS_REGISTRY.json`, `KSR92_FAILURE_REGISTRY.json`, `KSR92_RAW_RESULTS.json`.
+The sealed files are in `bundle/`, byte-identical to the sealed bundle. Read `bundle/KSR92_FINAL_REPORT.md` first, then `KSR92_PHASE0.json` (reproduction of KSR-88/90/91 and recorded discrepancies), `KSR92_HYPOTHESIS_REGISTRY.json`, `KSR92_FAILURE_REGISTRY.json`, `KSR92_RAW_RESULTS.json`.
 
 Seal: https://clawx.click/evidence/omega-publication-seals/seals/ksr92-shared-mechanism-discovery-2026-12-07.json · Page: https://clawx.click/ksr92.html
 
